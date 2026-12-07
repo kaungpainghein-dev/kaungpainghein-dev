@@ -17,7 +17,7 @@ I build scalable backend systems with **Spring Boot** and fast, intuitive user i
 
 - 🌱 Currently learning **C#** to expand my backend and application development toolkit
 - ⚙️ Experienced in RESTful APIs, relational database design, and responsive full-stack apps
-- 🎯 Driven by clean UI/UX, maintainable code, and end-to-end engineering
+- 🎯 Driven by clean minimalist UI/UX
 
 ---
 
