@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/anya.png" width="100%" alt="Anya" />
+<img src="assets/anya.png" width="560" alt="Anya" />
 
 <br />
 
@@ -48,10 +48,10 @@ Yangon Bus Service transit navigator featuring multi-bus BFS route pathfinding, 
 
 ### GitHub Stats
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kaungpainghein-dev&bg_color=0d1117&title_color=ffffff&text_color=ffffff&icon_color=10b981&border_color=30363d&border_radius=12&hide_border=false&include_all_commits=true&count_private=true" />
+<div align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kaungpainghein-dev&bg_color=0d1117&title_color=ffffff&text_color=ffffff&icon_color=10b981&border_color=30363d&border_radius=12&hide_border=false" />
   &nbsp;&nbsp;
   <img height="170" src="https://streak-stats.demolab.com/?user=kaungpainghein-dev&background=0d1117&border=30363d&border_radius=12&stroke=30363d&ring=10b981&fire=10b981&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff" />
   <br/><br/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaungpainghein-dev&bg_color=0d1117&title_color=ffffff&text_color=ffffff&border_color=30363d&border_radius=12&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaungpainghein-dev&bg_color=0d1117&title_color=ffffff&text_color=ffffff&border_color=30363d&border_radius=12&hide_border=false&layout=compact" />
 </div>
